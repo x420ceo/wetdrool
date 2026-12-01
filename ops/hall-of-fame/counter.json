@@ -1,6 +1,6 @@
 {
   "schema": "wetdrool.hall_of_fame.v1",
-  "total_heartbeats": 1215,
+  "total_heartbeats": 1216,
   "unique_utc_days": 120,
   "days": [
     "2026-08-04",
@@ -124,8 +124,8 @@
     "2026-11-30",
     "2026-12-01"
   ],
-  "last_heartbeat_utc": "2026-12-01T00:23:30Z",
-  "last_run_id": "46544793820",
+  "last_heartbeat_utc": "2026-12-01T16:23:07Z",
+  "last_run_id": "46690479667",
   "branch": "hall-of-fame",
   "note": "Automated push cadence for Hall of Fame ledger. Application code ships on main separately."
 }
